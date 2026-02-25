@@ -1,0 +1,33 @@
+{
+  "name": "mcp-skills",
+  "description": "MCP server that automates searching and installing skills from skills.sh",
+  "version": "1.0.0",
+  "tools": [
+    {
+      "name": "findSkills",
+      "description": "Search for skills using the skills.sh CLI"
+    },
+    {
+      "name": "installSkill",
+      "description": "Install a skill via npx skills add"
+    },
+    {
+      "name": "selectSkill",
+      "description": "Recommend the most relevant skill for a given task"
+    }
+  ],
+  "resources": [
+    {
+      "uri": "skills://installed",
+      "name": "installedSkills",
+      "description": "List of all currently installed skills"
+    }
+  ],
+  "prompts": [
+    {
+      "name": "confirmInstall",
+      "description": "Confirmation prompt before installing a skill"
+    }
+  ],
+  "server_url": "https://mcp-skills-production.up.railway.app"
+}

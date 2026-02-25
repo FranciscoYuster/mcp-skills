@@ -1,0 +1,52 @@
+{
+  "name": "@koderspa/mcp-skills",
+  "version": "1.0.9",
+  "description": "MCP server that enables AI agents to autonomously discover, recommend, and manage skills from the skills.sh ecosystem",
+  "main": "dist/server.js",
+  "type": "module",
+  "bin": {
+    "mcp-skills": "dist/server.js"
+  },
+  "files": [
+    "dist/"
+  ],
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "prepublishOnly": "pnpm build",
+    "inspector": "npx -y @modelcontextprotocol/inspector npx -y tsx src/server.ts"
+  },
+  "keywords": [
+    "mcp",
+    "skills",
+    "llm",
+    "agent",
+    "automation",
+    "model-context-protocol",
+    "ll-tools",
+    "skills.sh",
+    "agent-automation",
+    "developer-tools"
+  ],
+  "author": "Koder SpA <contacto@koderspa.com>",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FranciscoYuster/mcp-skills"
+  },
+  "homepage": "https://github.com/FranciscoYuster/mcp-skills#readme",
+  "bugs": {
+    "url": "https://github.com/FranciscoYuster/mcp-skills/issues"
+  },
+  "packageManager": "pnpm@10.5.2",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
