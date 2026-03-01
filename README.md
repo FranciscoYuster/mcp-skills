@@ -201,8 +201,7 @@
   Follow the MCP install [guide](https://code.visualstudio.com/docs/copilot/chat/mcp-servers#_add-an-mcp-server), use the standard config above. You can also install the mcp-skills MCP server using the VS Code CLI:
 
   ```bash
-  # For VS Code
-  code --add-mcp '{"name":"mcp-skills","command":"npx","args":["@koderspa/mcp-skills@latest"]}'
+  code --add-mcp "{\"name\":\"mcp-skills\",\"command\":\"npx\",\"args\":[\"@koderspa/mcp-skills@latest\"]}"
   ```
 
   After installation, the mcp-skills MCP server will be available for use with your GitHub Copilot agent in VS Code.
